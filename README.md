@@ -1,5 +1,4 @@
 # ursim_wsl
-Configuring WSL2 envronnement for URSim and ROS2
 
 **URSim + ROS 2 Jazzy sous WSL Ubuntu**
 
